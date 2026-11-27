@@ -1,16 +1,20 @@
-<h1 align="center">织影 Agent</h1>
+# 织影 Agent
 
-<p align="center"><b>Turn an idea into images and video with AI.</b></p>
-<p align="center"><a href="./README.md">简体中文</a> · <b>English</b></p>
+[简体中文](README.md)
 
-织影 Agent is an AI-assisted image and video creation tool. It guides a project from an idea and script through storyboards, reference images, video clips and editing, with opportunities to review and revise each stage.
+织影 Agent is an AI filmmaking workspace I maintain. Start with a story idea or pick an example. Review the script, storyboard and reference images before generating clips, or run the selected workflow automatically.
 
-## Features
+| Create | Start with | Output |
+| --- | --- | --- |
+| Short film | A story premise | A script, character designs, storyboards and a cut for each episode |
+| Product ad | A product and its selling points | An ad script, product shots and clips based on the approved images |
+| Comic drama | Characters and a central conflict | Episodic scripts, illustrated characters and a vertical series |
+| Travel promo | A destination and its highlights | Narrated sequences and scenic footage |
+| Product posters | A product description and reference photos | A set of images you can review and regenerate individually |
 
-- Create short films, e-commerce advertisements, comic dramas, travel promos and product posters.
-- Explore short-video, motion-transfer and digital-human workflows.
-- Use the workbench for individual text, image and video tasks.
-- Review task progress and generated content, and switch between light and dark themes.
+For a commuter mug ad, for example, describe the one-handed lid, supply a product photo and frame the opening action as a close-up. Review the reference image before rendering the shot, then join the finished clips. Reopen the project from the sidebar to revisit the result.
+
+The workspace also includes motion transfer from a reference video, talking-head videos from a portrait and script, and a dedicated short-video workflow. The workbench lets you run a single text, image or video task independently.
 
 ## Run locally
 

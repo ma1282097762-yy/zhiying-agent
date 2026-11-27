@@ -30,7 +30,7 @@ ui:
     - title: 降噪耳机
       image: /ui/ad-headphones.webp
       description: 嘈杂城市里的安静
-      idea: 一款主动降噪蓝牙耳机，40 小时续航，佩戴轻盈。目标人群是学生和通勤族，突出地铁、图书馆等嘈杂场景下一秒安静的对比。
+      idea: 一款主动降噪蓝牙耳机，40 小时续航，佩戴轻盈。面向日常通勤人群，突出地铁、公交等嘈杂场景下一秒安静的对比。
     - title: 有机绿茶
       image: /ui/ad-tea.webp
       description: 高山茶园直发

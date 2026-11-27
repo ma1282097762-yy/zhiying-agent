@@ -62,7 +62,7 @@ class BundledScenarioTests(unittest.TestCase):
         self.assertEqual(registry.errors, {})
         ids = [s.id for s in registry.list()]
         self.assertEqual(ids[0], "short_film")
-        # 学生新增的场景包也会被加载，这里只检查内置示例都在
+        # 自定义场景包也会被加载，这里只检查内置示例都在
         self.assertTrue({"short_film", "ecommerce_ad", "comic_drama", "travel_promo", "product_poster"} <= set(ids))
         self.assertFalse(registry.get("product_poster").needs_video_model)
 

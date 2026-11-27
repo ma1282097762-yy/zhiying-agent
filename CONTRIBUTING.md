@@ -2,13 +2,11 @@
 
 欢迎参与织影 Agent 的改进。你可以提出问题、完善文档、优化创作功能，或提交新的场景与功能。
 
-本指南面向第一次参与开源的同学，尽量只讲必要的部分。
-
 > **安全提醒：任何时候都不要把 API Key 粘贴到 Issue、PR、截图、提交记录或聊天里。** 密钥只放在本地的 `backend/config.yaml` 或 `.env` 中，这两个文件已被 git 忽略。
 
 ## 1. 本地开发环境
 
-按 [README 的「快速开始」](README.md#快速开始) 安装依赖（Python 3.12 + uv、Node.js、ffmpeg），然后在项目根目录：
+按 [README 的「本地运行」](README.md#本地运行) 安装依赖（Python 3.12 + uv、Node.js、ffmpeg），然后在项目根目录：
 
 ```bash
 ./scripts/dev.sh        # 同时启动后端 :8000 和前端 :3000
@@ -76,7 +74,7 @@ cd frontend && npx tsc --noEmit -p . && npm run build        # 前端类型检�
 
 ## 6. 用 AI 编程工具协作
 
-大多数同学会用 Claude Code、Cursor 等 AI 编程工具来改代码，这完全没问题。几点建议：
+使用 AI 编程工具时，可以按以下步骤协作。
 
 - **先让工具读项目说明**：开始前让它先阅读 `CLAUDE.md`、`AGENTS.md` 和本文件，再动手。例如：「先读 CLAUDE.md 和 CONTRIBUTING.md，然后帮我基于 ecommerce_ad 新建一个宠物食品广告场景」。
 - **把改动范围说清楚**：做场景时明确告诉它「只改 `backend/scenarios/<id>/`」，避免它顺手改动核心代码。
