@@ -1,4 +1,4 @@
-# ShortFilm Agent backend dependencies (mirror of pyproject.toml for pip installs)
+# 织影 Agent backend dependencies (mirror of pyproject.toml for pip installs)
 # Python 3.10+
 
 # Web Framework

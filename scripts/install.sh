@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# One-click installer for ShortFilm Agent.
+# One-click installer for 织影 Agent.
 
 set -euo pipefail
 
@@ -79,7 +79,7 @@ install_frontend() {
   info "Installing frontend dependencies..."
   cd "$FRONTEND_DIR"
 
-  check_command node "Node.js 18+ is required. Please install Node.js first."
+  check_command node "Node.js 20.9+ is required. Please install Node.js first."
   check_command npm "npm is required. Please install npm first."
 
   if [ -f "package-lock.json" ]; then
@@ -96,7 +96,7 @@ install_frontend() {
 }
 
 main() {
-  info "ShortFilm Agent one-click install"
+  info "织影 Agent one-click install"
   check_python
   check_ffmpeg
   install_backend
@@ -104,7 +104,7 @@ main() {
 
   cat <<EOF
 
-ShortFilm Agent installation complete.
+织影 Agent installation complete.
 
 Next steps:
   1. Edit backend API keys:

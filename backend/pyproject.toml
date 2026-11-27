@@ -1,7 +1,7 @@
 [project]
 name = "shortfilm-agent-backend"
 version = "0.1.0"
-description = "FastAPI backend for ShortFilm Agent, an AI short-film creation agent base"
+description = "FastAPI backend for 织影 Agent, an AI image and video creation application"
 authors = [
     {name = "HITsz-TMG"}
 ]
