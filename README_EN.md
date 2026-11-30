@@ -1,6 +1,7 @@
-# 织影 Agent
-
-[简体中文](README.md)
+<p align="center"><img src="frontend/app/icon.svg" width="88" height="88" alt="织影 Agent"></p>
+<h1 align="center">织影 Agent</h1>
+<p align="center">AI filmmaking workspace</p>
+<p align="center"><a href="#run-locally">Run locally</a> · <a href="README.md">简体中文</a></p>
 
 织影 Agent is an AI filmmaking workspace I maintain. Start with a story idea or pick an example. Review the script, storyboard and reference images before generating clips, or run the selected workflow automatically.
 
