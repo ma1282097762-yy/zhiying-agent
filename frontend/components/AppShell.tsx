@@ -382,6 +382,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
         <div className={clsx('flex h-full flex-col overflow-hidden transition-opacity duration-200', open ? 'opacity-100' : 'opacity-0')}>
           <div className="sfa-sidebar-brand flex h-16 items-center px-4 border-b border-gray-100">
             <div className="flex items-center min-w-0">
+              <img src="/icon.svg" width={28} height={28} alt="" className="mr-2.5 shrink-0" />
               <span className="text-base font-semibold text-gray-900 truncate">{brand.name}</span>
             </div>
           </div>

@@ -931,15 +931,6 @@ body {
     background: linear-gradient(180deg, #17181a 0%, #0d0e10 100%) !important;
     color: #e7e7e5;
 }
-.sfa-shell[data-theme="dark"] .sfa-sidebar-brand {
-    position: relative;
-}
-.sfa-shell[data-theme="dark"] .sfa-sidebar-brand::before {
-    content: '✦';
-    margin-right: 10px;
-    color: #e8e8e4;
-    font-size: 14px;
-}
 .sfa-shell[data-theme="dark"] .sfa-sidebar-brand span { color: #f4f4f2 !important; letter-spacing: .02em; }
 .sfa-shell[data-theme="dark"] .sfa-sidebar-link { color: #a7a7a6 !important; }
 .sfa-shell[data-theme="dark"] .sfa-sidebar-link:hover,
